@@ -8,3 +8,5 @@ Image models render what is named. "Mid-task" forces a candid moment rather than
 
 ## Character budget
 Gate: two lines, 140 characters total including the newline. The entry uses 135 characters (107 + newline + 27), leaving 5 characters of headroom while keeping the placeholder, light, dust, and mug intact.
+
+Validated locally before submission.
